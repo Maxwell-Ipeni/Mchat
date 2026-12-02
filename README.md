@@ -179,6 +179,4 @@ rather than here. Details in
 [`CONTRIBUTING.md`](./CONTRIBUTING.md) and
 [`.github/SECURITY.md`](./.github/SECURITY.md).
 
-## License
 
-[MIT](./LICENSE). Fork it, brand it, host it.
